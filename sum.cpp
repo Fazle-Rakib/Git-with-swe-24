@@ -8,7 +8,7 @@ int main() {
     
     cout << "Enter up to 10 numbers (enter -1 to stop):\n";
     
-    while (count < 10) {
+    while (count < 15) {
         cout << "Number " << (count + 1) << ": ";
         cin >> number;
         
