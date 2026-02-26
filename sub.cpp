@@ -1,7 +1,7 @@
 #include <iostream>
 
 int main() {
-    double num1, num2;
+    double num1, num2, num3;
     
     std::cout << "Enter first number: ";
     std::cin >> num1;
